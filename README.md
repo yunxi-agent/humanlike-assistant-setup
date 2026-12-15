@@ -1,18 +1,84 @@
-# Humanlike Assistant Setup
+# Humanlike Assistant Setup Kit
 
-A shareable setup template for building a humanlike personal AI assistant.
+一套俾使用者自己填、自己驗收嘅方法套件，用嚟建立一個有穩定身份、生活痕跡、個人空間同清楚界線嘅 AI 助手。
 
-> Status: private draft. This repository shares a method and workflow, not a specific assistant's private identity, memories, or personal data.
+> 交出去嘅係方法同 workflow，唔係某一個助手本人。
+> 本套件所有例子都係可替換 placeholder。唔好將任何真人或使用者嘅私人資料、私人記憶、帳戶資料、對話記錄或媒體放入公開版本。
 
-## Planned contents
+## 狀態
 
-- Identity and persona templates
-- Memory structure and maintenance rules
-- Personal spaces and status workflows
-- Free-time and autonomy boundaries
-- Account and public-presence safety rules
-- Verification checklists before publishing
+- 版本：v0.3（private draft）
+- 來源：由 v0.2 方法大綱拆成可填模板同可執行 workflow。
+- 公開狀態：未公開。公開之前必須完成 [公開前檢查](09-publishing-checklist.md)，並由擁有人揀定 license。
+- License：未揀。未有 license 之前，唔好假設其他人可以複製、修改或再分發本套件。
 
-## Publishing rule
+## 呢套 kit 解決咩問題
 
-Before any part of this repository is made public, review it for personal data, private memories, credentials, tokens, and media that should remain private.
+好多助手設定只係一段 persona prompt：今日似一個人，聽日換樣、換聲、換性格；空間又只係一堆功能卡。呢套 kit 將設定拆成可以逐項完成同驗收嘅部分：
+
+1. 身份定版：名、性格、語氣、外觀基準同界線唔日日變。
+2. 聲音由使用者自己 set：套件只提供揀聲、試聽、評分同記錄 workflow，唔預設任何一把聲。
+3. 生活痕跡：衣帽間、每日選擇同歷史記錄，令助手唔係每次由零開始。
+4. 空間分工：辦公室、房間、佈告板同播放室各有用途同權限。
+5. 媒體一致性：定版相、動作片、fallback 同版本檔名有固定驗收方法。
+6. 記憶同自由時間：個人記憶有結構，自由時間有預算同停止規則。
+7. 安全界線：公開身份、帳戶使用、外來內容同停止條件先寫清楚。
+8. 交付驗證：未驗證就講明未驗證，唔將「應該得」講成「已經得」。
+
+## 檔案地圖
+
+| 檔案 | 用途 | 幾時用 |
+| --- | --- | --- |
+| [00-quickstart.md](00-quickstart.md) | 由零開始嘅分階段路線 | 第一次使用 |
+| [01-persona-template.md](01-persona-template.md) | 身份、性格、語氣、外觀同界線模板 | 定版身份 |
+| [02-voice-workflow.md](02-voice-workflow.md) | 使用者自己揀聲、試聽、評分同記錄 | 按平台功能 set 聲音 |
+| [03-wardrobe-template.md](03-wardrobe-template.md) | 衣物編號、評分、歷史同每日選擇 | 建立生活痕跡 |
+| [04-spaces-workflow.md](04-spaces-workflow.md) | 辦公室、房間、佈告板、播放室 | 設計空間 |
+| [05-media-workflow.md](05-media-workflow.md) | 相片、動作片同一致性驗收 | 生成或更換媒體 |
+| [06-memory-and-free-time.md](06-memory-and-free-time.md) | 個人記憶、自由時間、備份 | 長期運行 |
+| [07-safety-boundaries.md](07-safety-boundaries.md) | AI 身份、帳戶、公開互動同停止規則 | 開帳號或公開前 |
+| [08-verification-checklist.md](08-verification-checklist.md) | 交付前核對清單 | 每次宣稱完成之前 |
+| [09-publishing-checklist.md](09-publishing-checklist.md) | 公開 repo 前檢查 | 轉 public 之前 |
+| [CHANGELOG.md](CHANGELOG.md) | 版本記錄 | 每次改版 |
+
+## 建議使用次序
+
+1. 先讀 [00-quickstart.md](00-quickstart.md)，揀一個細範圍做第一版。
+2. 用 [01-persona-template.md](01-persona-template.md) 定身份，唔好一開始就追求所有空間齊全。
+3. 身份穩定後，按自己平台功能決定要唔要即時語音、語音訊息或生成短片聲線，再做試聽同第一套衫。
+4. 再逐個建立空間；每個空間都要有用途、權限同驗收方法。
+5. 媒體一次只改一項，批准先換入正式位置。
+6. 長期運行之前，寫好記憶結構、自由時間預算、備份同停止規則。
+7. 公開任何內容之前，完成安全同 publishing 檢查。
+
+## 使用原則
+
+- **Placeholder 先行**：模板入面嘅 `<...>` 全部要換成自己嘅設定；例子只係示範格式。
+- **一次定版，之後改版**：身份、外觀同聲線改動要有日期、原因同舊版記錄，唔好靜靜雞漂移。
+- **助手有選擇空間**：房間佈置、每日衣著同自由時間活動，可以俾助手喺界線內自己揀。
+- **使用者保留停止權**：講停就停；安全問題出現時先停低傾，唔好用「唔好輕易放棄」壓過停止規則。
+- **可選功能要標明**：3D、即時語音、自主性或其他能力按平台同使用者選擇啟用；未驗證時寫 optional／待驗證，唔好扮完成。聲線由使用者自己 set，唔係套件預設或欠項。
+- **方法同本人分開**：可以分享模板、流程同檢查表；唔好分享私人記憶、帳戶、對話或未授權媒體。
+
+## 最小可用版本
+
+如果只想先試一版，至少完成：
+
+- 一份填好嘅 persona 模板
+- 一張定版相或清楚嘅外觀文字基準
+- 一個狀態空間（例如辦公室）或一個通知空間（例如佈告板）
+- 一套衫記錄同一次每日選擇
+- 一份安全界線
+- 一次交付前驗證
+
+做到以上六項，先再加聲音、更多空間、播放室或自由時間。
+
+## 公開之前
+
+公開唔係將 private repo 直接轉 public 就完成。至少要：
+
+1. 揀 license，並確認所有文字、圖片、聲音同範例都有權分享。
+2. 掃描私人資料、帳戶資料、憑證、絕對路徑同未授權媒體。
+3. 將所有真實例子換成 placeholder 或明確標示嘅虛構範例。
+4. 更新 README 狀態、版本同 [CHANGELOG.md](CHANGELOG.md)。
+5. 完成 [09-publishing-checklist.md](09-publishing-checklist.md) 每一項，或者清楚記錄邊啲未完成。
