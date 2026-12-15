@@ -17,12 +17,10 @@
 - 聲線由每位使用者自己 set；套件只提供揀聲、試聽、評分同記錄 workflow，唔預設任何一把聲。
 - 即時語音、語音訊息同生成短片聲線按使用者平台功能選擇。
 - 3D、即時語音、自主性等能力列作 optional／待驗證，唔宣稱已完成。
-- 套件維持 private draft；公開之前要完成 publishing checklist 並揀定 license。
+- 套件以 MIT License 公開；公開之前已完成私隱同 secret 掃描。
 
 ### 未決事項
 
-- License 未揀。
-- 是否公開、幾時公開，未決定。
 - 帳戶 2FA／recovery 是否設定，由帳戶擁有人另行決定。
 
 ## v0.2 — 方法大綱

@@ -7,10 +7,10 @@
 
 ## 狀態
 
-- 版本：v0.3（private draft）
+- 版本：v0.3
 - 來源：由 v0.2 方法大綱拆成可填模板同可執行 workflow。
-- 公開狀態：未公開。公開之前必須完成 [公開前檢查](09-publishing-checklist.md)，並由擁有人揀定 license。
-- License：未揀。未有 license 之前，唔好假設其他人可以複製、修改或再分發本套件。
+- 公開狀態：公開版本。分享嘅係方法同 workflow，唔係任何助手本人或私人資料。
+- License：[MIT](LICENSE)。
 
 ## 呢套 kit 解決咩問題
 
@@ -73,7 +73,7 @@
 
 做到以上六項，先再加聲音、更多空間、播放室或自由時間。
 
-## 公開之前
+## 如果你 fork 之後再公開
 
 公開唔係將 private repo 直接轉 public 就完成。至少要：
 
