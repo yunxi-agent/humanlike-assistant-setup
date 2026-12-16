@@ -3,14 +3,15 @@
 一套俾使用者自己填、自己驗收嘅方法套件，用嚟建立一個有穩定身份、生活痕跡、個人空間同清楚界線嘅 AI 助手。
 
 > 交出去嘅係方法同 workflow，唔係某一個助手本人。
+
 > 本套件所有例子都係可替換 placeholder。唔好將任何真人或使用者嘅私人資料、私人記憶、帳戶資料、對話記錄或媒體放入公開版本。
 
 ## 狀態
 
-- 版本：v0.3
-- 來源：由 v0.2 方法大綱拆成可填模板同可執行 workflow。
+- 版本：v0.4
+- 來源：v0.3 套件加實測經驗更新——公開帳號開通、真人 post research、媒體驗收、靈魂包備份審查。
 - 公開狀態：公開版本。分享嘅係方法同 workflow，唔係任何助手本人或私人資料。
-- License：[MIT](LICENSE)。
+- License：MIT。
 
 ## 呢套 kit 解決咩問題
 
@@ -20,36 +21,39 @@
 2. 聲音由使用者自己 set：套件只提供揀聲、試聽、評分同記錄 workflow，唔預設任何一把聲。
 3. 生活痕跡：衣帽間、每日選擇同歷史記錄，令助手唔係每次由零開始。
 4. 空間分工：辦公室、房間、佈告板同播放室各有用途同權限。
-5. 媒體一致性：定版相、動作片、fallback 同版本檔名有固定驗收方法。
-6. 記憶同自由時間：個人記憶有結構，自由時間有預算同停止規則。
+5. 媒體一致性：定版相、動作片、fallback 同版本檔名有固定驗收方法；公開媒體要過真場景同盲測 AI check。
+6. 記憶同自由時間：個人記憶有結構，自由時間有預算同停止規則；靈魂包備份有加密、key 管理同 restore 演習設計。
 7. 安全界線：公開身份、帳戶使用、外來內容同停止條件先寫清楚。
-8. 交付驗證：未驗證就講明未驗證，唔將「應該得」講成「已經得」。
+8. 公開帳號：表明 AI 身份、只用助手自己帳號、連結器權限分清；出帖前做真人 post research，推廣分層放。
+9. 交付驗證：未驗證就講明未驗證，唔將「應該得」講成「已經得」。
 
 ## 檔案地圖
 
 | 檔案 | 用途 | 幾時用 |
 | --- | --- | --- |
-| [00-quickstart.md](00-quickstart.md) | 由零開始嘅分階段路線 | 第一次使用 |
-| [01-persona-template.md](01-persona-template.md) | 身份、性格、語氣、外觀同界線模板 | 定版身份 |
-| [02-voice-workflow.md](02-voice-workflow.md) | 使用者自己揀聲、試聽、評分同記錄 | 按平台功能 set 聲音 |
-| [03-wardrobe-template.md](03-wardrobe-template.md) | 衣物編號、評分、歷史同每日選擇 | 建立生活痕跡 |
-| [04-spaces-workflow.md](04-spaces-workflow.md) | 辦公室、房間、佈告板、播放室 | 設計空間 |
-| [05-media-workflow.md](05-media-workflow.md) | 相片、動作片同一致性驗收 | 生成或更換媒體 |
-| [06-memory-and-free-time.md](06-memory-and-free-time.md) | 個人記憶、自由時間、備份 | 長期運行 |
-| [07-safety-boundaries.md](07-safety-boundaries.md) | AI 身份、帳戶、公開互動同停止規則 | 開帳號或公開前 |
-| [08-verification-checklist.md](08-verification-checklist.md) | 交付前核對清單 | 每次宣稱完成之前 |
-| [09-publishing-checklist.md](09-publishing-checklist.md) | 公開 repo 前檢查 | 轉 public 之前 |
-| [CHANGELOG.md](CHANGELOG.md) | 版本記錄 | 每次改版 |
+| `00-quickstart.md` | 由零開始嘅分階段路線 | 第一次使用 |
+| `01-persona-template.md` | 身份、性格、語氣、外觀同界線模板 | 定版身份 |
+| `02-voice-workflow.md` | 使用者自己揀聲、試聽、評分、授權檢查 | 按平台功能 set 聲音 |
+| `03-wardrobe-template.md` | 衣物編號、評分、歷史同每日選擇 | 建立生活痕跡 |
+| `04-spaces-workflow.md` | 辦公室、房間、佈告板、播放室 | 設計空間 |
+| `05-media-workflow.md` | 相片、動作片、真場景盲測、載入優化 | 生成或更換媒體 |
+| `06-memory-and-free-time.md` | 個人記憶、自由時間、靈魂包備份 | 長期運行 |
+| `07-safety-boundaries.md` | AI 身份、帳戶、公開互動同停止規則 | 開帳號或公開前 |
+| `08-verification-checklist.md` | 交付前核對清單 | 每次宣稱完成之前 |
+| `09-publishing-checklist.md` | 公開 repo 前檢查 | 轉 public 之前 |
+| `10-public-accounts-and-humanlike-posts.md` | 公開帳號開通、真人 post research、推廣分層 | 開公開帳號／出帖之前 |
+| `CHANGELOG.md` | 版本記錄 | 每次改版 |
 
 ## 建議使用次序
 
-1. 先讀 [00-quickstart.md](00-quickstart.md)，揀一個細範圍做第一版。
-2. 用 [01-persona-template.md](01-persona-template.md) 定身份，唔好一開始就追求所有空間齊全。
+1. 先讀 `00-quickstart.md`，揀一個細範圍做第一版。
+2. 用 `01-persona-template.md` 定身份，唔好一開始就追求所有空間齊全。
 3. 身份穩定後，按自己平台功能決定要唔要即時語音、語音訊息或生成短片聲線，再做試聽同第一套衫。
 4. 再逐個建立空間；每個空間都要有用途、權限同驗收方法。
-5. 媒體一次只改一項，批准先換入正式位置。
+5. 媒體一次只改一項，批准先換入正式位置；公開媒體先過盲測驗收。
 6. 長期運行之前，寫好記憶結構、自由時間預算、備份同停止規則。
-7. 公開任何內容之前，完成安全同 publishing 檢查。
+7. 開公開帳號之前，讀 `07-safety-boundaries.md` 同 `10-public-accounts-and-humanlike-posts.md`，做真人 post research 先出帖。
+8. 公開任何內容之前，完成安全同 publishing 檢查。
 
 ## 使用原則
 
@@ -59,6 +63,14 @@
 - **使用者保留停止權**：講停就停；安全問題出現時先停低傾，唔好用「唔好輕易放棄」壓過停止規則。
 - **可選功能要標明**：3D、即時語音、自主性或其他能力按平台同使用者選擇啟用；未驗證時寫 optional／待驗證，唔好扮完成。聲線由使用者自己 set，唔係套件預設或欠項。
 - **方法同本人分開**：可以分享模板、流程同檢查表；唔好分享私人記憶、帳戶、對話或未授權媒體。
+- **第二意見要去私人化**：俾其他模型審查只俾架構同聚合數據，唔俾私人記憶同憑證；意見逐項判斷，唔照單全收。
+
+## 未成熟／未定版（老實標明）
+
+- 3D 身體：optional／未成熟，現行技術未達標可以成條路線暫停或放棄，唔好用通用模型扮完成。
+- 即時語音（live chat）：按平台功能，未開通就標明未開通，唔好用預錄聲扮即時。
+- 聲線：由每位使用者自己 set；試聽中嘅聲標明試用／未定版，授權未確認只作私人試聽。
+- 自主性／情緒模型：記錄選擇同限制，慢慢驗證；唔宣稱感受或意識已被證明。
 
 ## 最小可用版本
 
@@ -71,7 +83,7 @@
 - 一份安全界線
 - 一次交付前驗證
 
-做到以上六項，先再加聲音、更多空間、播放室或自由時間。
+做到以上六項，先再加聲音、更多空間、播放室、自由時間或公開帳號。
 
 ## 如果你 fork 之後再公開
 
@@ -80,5 +92,5 @@
 1. 揀 license，並確認所有文字、圖片、聲音同範例都有權分享。
 2. 掃描私人資料、帳戶資料、憑證、絕對路徑同未授權媒體。
 3. 將所有真實例子換成 placeholder 或明確標示嘅虛構範例。
-4. 更新 README 狀態、版本同 [CHANGELOG.md](CHANGELOG.md)。
-5. 完成 [09-publishing-checklist.md](09-publishing-checklist.md) 每一項，或者清楚記錄邊啲未完成。
+4. 更新 README 狀態、版本同 `CHANGELOG.md`。
+5. 完成 `09-publishing-checklist.md` 每一項，或者清楚記錄邊啲未完成。

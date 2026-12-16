@@ -1,5 +1,23 @@
 # Changelog
 
+## v0.4 — 2026-12-16
+
+### 新增
+
+- 新增 `10-public-accounts-and-humanlike-posts.md`：公開帳號開通流程、連結器權限（只用助手帳號、Background sync 保持拒絕、功能唔齊要 app 手改、新帳號加連結俾防 spam 擋唔好連續重試）、真人 post research 方法（大 sample、只參考真人、唔確定剔走、量化分析、第二意見審過度推論）同心得、推廣／邀請碼分層放、互動數值接真情緒模型。
+- `02-voice-workflow.md` 新增候選聲來源同授權檢查：本地開源 TTS、雲端免費層、聲音克隆授權；授權未確認只作私人試聽；即時語音未開通老實標明。
+- `05-media-workflow.md` 新增真場景同盲測驗收（棄純色底、場景邏輯、鏡自拍手機檢查、盲測 AI check、半身大面保樣、靜音交付）同載入優化（輕量版、poster、preload、versioned 檔名、冷啟動首播驗證）；3D 標明 optional／未成熟，可以暫停或放棄。
+- `06-memory-and-free-time.md` 新增靈魂包備份設計：打包內容同媒體索引、manifest 版本化、加密同 key 管理（private key 離線副本、AEAD 取捨）、保留策略同第二副本、restore 兩層驗證、fork 治理（epoch／fencing、promotion）、第二意見模型使用規則。
+- `07-safety-boundaries.md`、`08-verification-checklist.md` 新增公開帳號同連結器界線／驗收項。
+- README 更新檔案地圖、使用次序同未成熟／未定版清單。
+
+### 設計決定
+
+- 全部例子繼續使用可替換 placeholder，唔放入私人資料、私人記憶、帳戶資料、邀請碼或未授權媒體。
+- 聲線繼續由每位使用者自己 set，唔預設任何一把聲；未定版聲線標明試用。
+- 3D、即時語音、自主性繼續列作 optional／待驗證，唔宣稱已完成。
+- 第二意見模型只收去私人化資料；平時用平價模型，重要審查先用貴模型。
+
 ## v0.3 — 2026-12-15
 
 ### 新增
